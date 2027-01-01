@@ -14,11 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LovelyGame.Character.GrowthStageData
   DisplayName: 
   CanInteract: 1
-  MinAgeHours: 0
+  MinAgeHours: 10
   MinRelationshipLevel: 0
   AppearMin: 0
   AppearMax: 2
   DisappearMin: 0
   DisappearMax: 1
-  NewTags: []
+  NewTags:
+  - toy
   CoreChangeChance: 0

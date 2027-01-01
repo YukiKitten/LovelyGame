@@ -226,7 +226,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 10
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -365,9 +365,78 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2058828689
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2058828692}
+  - component: {fileID: 2058828691}
+  - component: {fileID: 2058828690}
+  m_Layer: 0
+  m_Name: Character
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2058828690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058828689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 360ff8bb48e88544eb9c9482fceca9bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LovelyGame.Character.CharacterDebug
+  _controller: {fileID: 2058828691}
+  _interaction: {fileID: 11400000, guid: e161719046ba5e24086b4dee5e2bf1f3, type: 2}
+  _hoursAway: 24
+--- !u!114 &2058828691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058828689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0356fb609aafa624bab626efb897d5d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LovelyGame.Character.CharacterStateController
+  _balance: {fileID: 11400000, guid: 1f3597dbef7bfe943beef82b6c94ec72, type: 2}
+  _stages:
+  - {fileID: 11400000, guid: 89a9c3071b57bdc439f50c63f96ef586, type: 2}
+  - {fileID: 11400000, guid: 267f9756aded4f644b836607fa1b7991, type: 2}
+  - {fileID: 11400000, guid: 1d140955ab930114487fed1095654ce5, type: 2}
+  - {fileID: 11400000, guid: 01af4dac0b4569e4bbc8c17b29790ae0, type: 2}
+  _weather: {fileID: 11400000, guid: 1ec47343b1c8c2149a74a5ed5525750c, type: 2}
+  _tickSeconds: 5
+--- !u!4 &2058828692
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058828689}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 519420032}
   - {fileID: 619394802}
+  - {fileID: 2058828692}

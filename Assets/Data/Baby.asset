@@ -20,5 +20,6 @@ MonoBehaviour:
   AppearMax: 2
   DisappearMin: 0
   DisappearMax: 1
-  NewTags: []
+  NewTags:
+  - toy
   CoreChangeChance: 0

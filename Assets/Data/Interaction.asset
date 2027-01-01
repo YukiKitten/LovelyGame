@@ -12,9 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69e4ef2f8b71cf64aa24fdd9fea6e987, type: 3}
   m_Name: Interaction
   m_EditorClassIdentifier: Assembly-CSharp::LovelyGame.Character.InteractionData
-  Id: 
+  Id: cake
   DisplayName: 
-  Tags: []
-  NeedChanges: []
+  Tags:
+  - sweet
+  NeedChanges:
+  - Need: 0
+    Amount: 20
   Mood: 5
   RelationshipPoints: 5

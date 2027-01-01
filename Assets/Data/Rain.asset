@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a66b07969993bce49bdca89ded3cad75, type: 3}
   m_Name: Rain
   m_EditorClassIdentifier: Assembly-CSharp::LovelyGame.Character.WeatherData
-  Id: 
-  Tags: []
+  Id: rain
+  Tags:
+  - rain
   MoodModifier: 0

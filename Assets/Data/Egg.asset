@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Egg
   m_EditorClassIdentifier: Assembly-CSharp::LovelyGame.Character.GrowthStageData
   DisplayName: 
-  CanInteract: 1
+  CanInteract: 0
   MinAgeHours: 0
   MinRelationshipLevel: 0
   AppearMin: 0
