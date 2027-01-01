@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d611c6cebd268cf4e8db4f3351b7274c, type: 3}
+  m_Name: Character Balance
+  m_EditorClassIdentifier: Assembly-CSharp::LovelyGame.Character.CharacterBalance
+  Needs:
+  - Type: 0
+    DecayPerHour: 5
+    Threshold: 40
+    MaxMoodPenalty: 15
+  - Type: 1
+    DecayPerHour: 3
+    Threshold: 40
+    MaxMoodPenalty: 15
+  - Type: 2
+    DecayPerHour: 6
+    Threshold: 40
+    MaxMoodPenalty: 15
+  - Type: 3
+    DecayPerHour: 2
+    Threshold: 40
+    MaxMoodPenalty: 15
+  BaseMood: 50
+  MoodDriftPerHour: 12
+  WeatherPreferenceBonus: 7
+  LikeBonus: 4
+  LevelThresholds: 0000000064000000fa000000f401000084030000dc050000
+  RepeatWindowHours: 3
+  RepeatFalloff: 0.7
+  MaxAbsenceHours: 48
+  AbsenceNeedFloor: 15
+  AbsenceMoodFloor: 20
+  LongingAfterHours: 8
+  MaxLongingPenalty: 20
+  RelationshipGraceHours: 72
+  RelationshipLossPerDay: 5
+  CoreTags:
+  - sweet
+  - fruit
+  - flowers
+  - rain
+  - sun
+  - hugs
+  CorePreferenceCount: 3
+  MaxAcquired: 8
+  ExposuresToAppear: 3
+  DailyNoticeableChanges: 1
+  LearnStep: 0.15
+  CoreLearnMultiplier: 0.3
+  BoredomStep: 0.25
+  BoredomAfterRepeats: 3
+  ReinforceStrength: 0.15
+  StrengthDecayPerDay: 0.05
